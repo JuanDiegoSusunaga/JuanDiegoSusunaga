@@ -11,7 +11,6 @@ Construyo aplicaciones web y exploro la relación entre matemáticas, aprendizaj
 - **QNexus:** creador y desarrollador de un ERP web para infraestructura y construcción, con módulos de operaciones, inventarios, compras, personal y finanzas, funcionamiento sin conexión y validación mediante QR.
 - **NEXUS:** trabajo de grado sobre una arquitectura blockchain de doble capa y criptografía post-cuántica. Desarrollo un prototipo de referencia en Rust bajo la dirección de Pedro Mario Wightman Rojas.
 - **Investigación en IA:** experimentos con capas neuronales circulantes mediante FFT y grafos HNSW para búsqueda vectorial y recuperación semántica, usando Python y PyTorch.
-- **AIESEC en Rosario:** miembro del área iGV, con apoyo a proyectos de impacto social e integración de voluntarios internacionales.
 
 ## Proyectos destacados
 
