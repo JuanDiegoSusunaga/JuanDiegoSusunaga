@@ -1,6 +1,6 @@
 # Hola, soy Juan Diego
 
-Estudiante de **Matemáticas Aplicadas y Ciencias de la Computación (MACC)** en la **Universidad del Rosario**, con énfasis en Inteligencia Artificial · **8.º semestre**.
+Estudiante de **Matemáticas Aplicadas y Ciencias de la Computación (MACC)** en la **Universidad del Rosario**, con énfasis en Inteligencia Artificial.
 
 Construyo aplicaciones web y exploro la relación entre matemáticas, aprendizaje automático y sistemas. Mi trabajo abarca el desarrollo de producto, desde el modelo de datos hasta el despliegue, y la investigación en criptografía post-cuántica.
 
@@ -30,7 +30,7 @@ Más proyectos y casos de estudio en mi [portafolio](https://github.com/JuanDieg
 
 ## Formación y certificaciones
 
-- **Universidad del Rosario:** MACC, énfasis en Inteligencia Artificial; 8.º semestre.
+- **Universidad del Rosario:** MACC, énfasis en Inteligencia Artificial.
 - **Tecnológico de Monterrey:** intercambio académico durante el **primer semestre de 2025**.
 - **[Q-AI: Summer School on Quantum Artificial Intelligence](https://urosario.edu.co/summer-school/q-ai-summer-school-on-quantum-artificial-intelligence):** Universidad del Rosario, en colaboración con la Université du Québec à Trois-Rivières (Canadá). **14–18 de julio de 2025 · 25 horas · en inglés · certificado de participación.** Formación en computación cuántica, circuitos con Qiskit y aprendizaje automático cuántico.
 
