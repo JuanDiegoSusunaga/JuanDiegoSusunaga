@@ -19,7 +19,6 @@ Construyo aplicaciones web y exploro la relación entre matemáticas, aprendizaj
 | --- | --- | --- |
 | [QNexus — caso de estudio](https://github.com/JuanDiegoSusunaga/portfolio/blob/main/projects/qnexus.md) | Contexto del ERP y decisiones de arquitectura. El código del producto es privado. | Next.js, TypeScript, PostgreSQL, Supabase, IndexedDB |
 | [NEXUS](https://github.com/JuanDiegoSusunaga/nexus) | Modelo y prototipo de investigación con firmas post-cuánticas y una prueba de concepto STARK. El repositorio distingue lo implementado, lo modelado y el trabajo futuro. | Rust, criptografía post-cuántica, blockchain |
-| [Casa de los Famosos · PUJMUN XI](https://github.com/JuanDiegoSusunaga/casa-famosos-pujmun) | Plataforma de votación, interacción en vivo y administración para un evento universitario. | Next.js, TypeScript, Supabase, Vitest, Playwright |
 | [Planificador de procesos para UR-OS](https://github.com/JuanDiegoSusunaga/Planificador-de-Procesos-Predictivo-e-Interactivo-ML-para-UR-OS) | Planificador de procesos con aprendizaje automático para un sistema operativo educativo. | Java, ML |
 
 Más proyectos y casos de estudio en mi [portafolio](https://github.com/JuanDiegoSusunaga/portfolio).
